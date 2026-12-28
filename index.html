@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Color as Culture — A Photographic Spectrum of Dining Brands</title>
-<meta name="description" content="47 photographs of dining brands, sorted by their dominant hue from red to purple. Color as Culture — Introduction to Cultural Studies, Midterm Assessment.">
+<meta name="description" content="43 photographs of dining brands, sorted by their dominant hue from red to purple. Color as Culture — Introduction to Cultural Studies, Midterm Assessment.">
 <style>
   :root{
-    --paper:#F2EFE8;
+    --paper:#FFFFFF;
     --ink:#141311;
     --muted:#847E71;
     --line:rgba(20,19,17,.18);
@@ -60,7 +60,7 @@
   .lang-switch{
     flex:none; display:flex; align-items:center; gap:2px; padding:2px;
     border:1px solid var(--line); border-radius:99px; pointer-events:auto;
-    background:rgba(242,239,232,.72);
+    background:rgba(255,255,255,.72);
   }
   .lang-switch button{
     appearance:none; -webkit-appearance:none; border:0; background:transparent;
@@ -191,7 +191,9 @@
     display:flex; flex-direction:column; align-items:flex-start;
     padding:66px 7vw 54px;
     overflow-y:auto;
+    cursor:grab; touch-action:none; overscroll-behavior:contain;
   }
+  .outro.dragging{ cursor:grabbing; user-select:none; -webkit-user-select:none; }
   .outro-inner{ width:100%; max-width:1120px; margin:0 auto; }
   .outro h2{
     margin:16px 0 4px;
@@ -254,7 +256,7 @@
     box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);
   }
   .wheel-legend .sw-warm{ background:linear-gradient(90deg,#A8212F,#8C5220,#776A07); }
-  .wheel-legend .sw-green{ background:repeating-linear-gradient(45deg,#d6d2c6 0 3px,#f2efe8 3px 6px); }
+  .wheel-legend .sw-green{ background:repeating-linear-gradient(45deg,#d6d2c6 0 3px,#ffffff 3px 6px); }
   .wheel-legend .sw-cold{ background:linear-gradient(90deg,#12556E,#386298,#352F7D); }
   .wheel-legend .wl-txt b{ display:block; font-size:13px; font-weight:600; letter-spacing:.01em; }
   .wheel-legend .wl-txt em{ display:block; font-style:normal; font-size:11px; color:var(--muted); margin-top:2px; font-variant-numeric:tabular-nums; }
@@ -300,7 +302,7 @@
     <div class="huebar" id="huebar" aria-hidden="true"></div>
     <div class="hue-cursor" id="hueCursor"></div>
   </div>
-  <span class="hud-count" id="hudCount">— / 47</span>
+  <span class="hud-count" id="hudCount">— / 43</span>
   <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
     <button type="button" data-lang="en" class="on" aria-pressed="true">EN</button>
     <button type="button" data-lang="zh" aria-pressed="false">中文</button>
@@ -316,7 +318,7 @@
         <h1 data-i18n="coverH1" data-i18n-html>Color<br>as<br>Culture</h1>
         <div class="cover-rule"></div>
         <p class="cover-sub" data-i18n="coverSub">A photographic spectrum of dining brands</p>
-        <p class="cover-note" data-i18n="coverNote">47 photographs, reduced to their dominant hue and ordered from red to purple.</p>
+        <p class="cover-note" data-i18n="coverNote">43 photographs, reduced to their dominant hue and ordered from red to purple.</p>
         <p class="cover-hint" data-i18n="coverHint" data-i18n-html><span>Drag</span><span class="arrow">→</span><span>Scroll</span><span>← →</span></p>
       </div>
       <div class="slide-foot">
@@ -330,46 +332,46 @@
     <section class="outro" id="outro">
       <div class="outro-inner">
         <p class="eyebrow" data-i18n="outroEyebrow">Concept — Color as Culture</p>
-        <h2 data-i18n="outroH2">The colour the light chose</h2>
+        <h2 data-i18n="outroH2">The color the light chooses</h2>
         <p class="outro-cn" data-i18n="outroCn">光选择的颜色</p>
 
         <div class="outro-cols">
           <div class="outro-en">
-            <p>Every dining brand chooses a colour to be recognised — red for appetite, green for freshness, blue for trust. Yet photographed inside the mall, almost all of them return the same warm spectrum: amber, orange, a little red.</p>
-            <p>43 of the 47 images fall between 345° and 53° on the hue wheel — red, orange, amber, yellow-green — and the green range between 90° and 160° stays empty. Warm interior light smooths the brands into one continuous field; only four cold colours break through at the far end.</p>
-            <p>This is colour as culture at work: not only how brands use colour, but how the everyday environment takes it back.</p>
+            <p>Every dining brand chooses a color to be recognised — red for appetite, green for freshness, blue for trust. Yet photographed inside the mall (at Hankyu and Wanda Plaza in Ningbo), almost all of them return the same warm spectrum: amber, orange, a little red.</p>
+            <p>42 of the 43 images fall between 345° and 53° on the hue wheel — red, orange, amber, yellow-green — and the green range between 90° and 160° stays empty. Warm interior light smooths the brands into one continuous field; only one cold colour breaks through at the far end.</p>
+            <p>This is exactly how “color as culture” works: it’s not just about how brands use color, but also about how our everyday environments reclaim it.</p>
           </div>
           <div class="outro-zh">
-            <p>每个餐饮品牌都选择一种颜色让自己被认出——红代表食欲，绿代表新鲜，蓝代表信任。但在商场里拍下它们时，几乎全部颜色都回到同一片暖色：琥珀、橙，以及一点红。</p>
-            <p>47 张照片中有 43 张落在色相环 345°–53° 之间（红、橙、琥珀到黄绿），90°–160° 的绿色区间完全空白。暖色室内光把品牌抹平为同一片连续的颜色，只有末端的四张冷色勉强穿出。</p>
+            <p>每个餐饮品牌都选择一种颜色让自己被认出——红代表食欲，绿代表新鲜，蓝代表信任。但在商场里（宁波阪急百货与万达广场）拍下它们时，几乎全部颜色都回到同一片暖色：琥珀、橙，以及一点红。</p>
+            <p>43 张照片中有 42 张落在色相环 345°–53° 之间（红、橙、琥珀到黄绿），90°–160° 的绿色区间完全空白。暖色室内光把品牌抹平为同一片连续的颜色，只有末端的一张冷色勉强穿出。</p>
             <p>这正是“色彩即文化”的运作方式：不只是品牌如何使用颜色，更是日常环境如何把颜色收回。</p>
           </div>
         </div>
 
         <div class="wheel-block">
           <figure class="wheel-figure">
-            <svg id="hueWheel" viewBox="40 40 400 400" role="img" aria-label="Hue wheel: the 47 photographs distributed across 360 degrees of hue; 43 sit in the warm band between 345° and 53°"></svg>
-            <figcaption data-i18n="wheelCaption">Hue wheel · share of the 47 photographs</figcaption>
+            <svg id="hueWheel" viewBox="40 40 400 400" role="img" aria-label="Hue wheel: the 43 photographs distributed across 360 degrees of hue; 42 sit in the warm band between 345° and 53°"></svg>
+            <figcaption data-i18n="wheelCaption">Hue wheel · share of the 43 photographs</figcaption>
           </figure>
           <div class="wheel-legend">
             <h3 data-i18n="wheelH3">Share of photographs by hue</h3>
             <ul>
-              <li><i class="sw sw-warm"></i><span class="wl-txt"><b data-i18n="wheelWarmB">Warm band · 345°–53°</b><em data-i18n="wheelWarmE">43 of 47 photographs · 91.5%</em></span></li>
-              <li><i class="sw sw-green"></i><span class="wl-txt"><b data-i18n="wheelGreenB">Green gap · 90°–160°</b><em data-i18n="wheelGreenE">0 of 47 photographs · 0%</em></span></li>
-              <li><i class="sw sw-cold"></i><span class="wl-txt"><b data-i18n="wheelColdB">Cold tail · 197°–245°</b><em data-i18n="wheelColdE">4 of 47 photographs · 8.5%</em></span></li>
+              <li><i class="sw sw-warm"></i><span class="wl-txt"><b data-i18n="wheelWarmB">Warm band · 345°–53°</b><em data-i18n="wheelWarmE">42 of 43 photographs · 97.7%</em></span></li>
+              <li><i class="sw sw-green"></i><span class="wl-txt"><b data-i18n="wheelGreenB">Green gap · 90°–160°</b><em data-i18n="wheelGreenE">0 of 43 photographs · 0%</em></span></li>
+              <li><i class="sw sw-cold"></i><span class="wl-txt"><b data-i18n="wheelColdB">Cold tail · 197°–245°</b><em data-i18n="wheelColdE">1 of 43 photographs · 2.3%</em></span></li>
             </ul>
             <p class="wheel-note" data-i18n="wheelNote">Each wedge is a 10° hue bin; its length is the number of photographs that fall inside it, and its colour is the average of their measured HEX values. The ring behind it is the full 360° hue wheel.</p>
           </div>
         </div>
 
         <div class="stats">
-          <div><b>47</b><span data-i18n="stat1">photographs</span></div>
-          <div><b>43</b><span data-i18n="stat2">in 345°–53°</span></div>
+          <div><b>43</b><span data-i18n="stat1">photographs</span></div>
+          <div><b>42</b><span data-i18n="stat2">in 345°–53°</span></div>
           <div><b>0</b><span data-i18n="stat3">in green 90–160°</span></div>
-          <div><b>4</b><span data-i18n="stat4">in 197°–245°</span></div>
+          <div><b>1</b><span data-i18n="stat4">in 197°–245°</span></div>
         </div>
 
-        <p class="method" data-i18n="method">Method — 47 photographs of dining brands in one commercial district. Each image is reduced to its dominant hue (peak of saturated pixels in HSV) and sorted from 0° to 360°. Hue values are measured; HEX values are the resulting average colour of each photograph, not the brand's official colour.</p>
+        <p class="method" data-i18n="method">Method — 43 photographs of dining brands in one commercial district. Each image is reduced to its dominant hue (peak of saturated pixels in HSV) and sorted from 0° to 360°. Hue values are measured; HEX values are the resulting average colour of each photograph, not the brand's official colour.</p>
 
         <div class="outro-foot">
           <span data-i18n="outroFootLeft">← drag back to the beginning</span>
@@ -412,27 +414,23 @@
     { no: 24, brand: "WenTiNG", hue: 34.7, hex: "#976C30", w: 1067, h: 1600 },
     { no: 25, brand: "MOXIAN · BARBECUE", hue: 35.1, hex: "#744F1C", w: 1600, h: 716 },
     { no: 26, brand: "漫漫 MANMAN", hue: 35.1, hex: "#976A29", w: 1600, h: 1146 },
-    { no: 27, brand: "Pizza Hut", hue: 35.5, hex: "#715020", w: 1276, h: 1600 },
-    { no: 28, brand: "裴社长", hue: 35.5, hex: "#8C6122", w: 1600, h: 874 },
-    { no: 29, brand: "牛排家", hue: 35.7, hex: "#7E581F", w: 1600, h: 1510 },
-    { no: 30, brand: "稻状元", hue: 35.8, hex: "#8F6424", w: 1600, h: 832 },
-    { no: 31, brand: "BébéDonut", hue: 36.0, hex: "#846940", w: 1067, h: 1600 },
-    { no: 32, brand: "Venchi", hue: 36.0, hex: "#966F36", w: 1600, h: 999 },
-    { no: 33, brand: "Peet's Coffee", hue: 36.2, hex: "#744B0C", w: 1600, h: 1067 },
-    { no: 34, brand: "田耕记", hue: 36.3, hex: "#614925", w: 1600, h: 800 },
-    { no: 35, brand: "糖纸", hue: 37.0, hex: "#6D532A", w: 1600, h: 1067 },
-    { no: 36, brand: "Tim Hortons", hue: 37.0, hex: "#7C5619", w: 1256, h: 1600 },
-    { no: 37, brand: "HATME", hue: 37.3, hex: "#8D6A2F", w: 1600, h: 894 },
-    { no: 38, brand: "MOLLY TEA 茉莉奶白", hue: 42.6, hex: "#8F6D1B", w: 1422, h: 1600 },
-    { no: 39, brand: "鮨政", hue: 42.9, hex: "#705920", w: 1600, h: 1079 },
-    { no: 40, brand: "巴奴毛肚火锅", hue: 43.3, hex: "#7E5D09", w: 1600, h: 1067 },
-    { no: 41, brand: "MOLLY TEA 茉莉奶白", hue: 44.0, hex: "#A38C4C", w: 1600, h: 1067 },
-    { no: 42, brand: "SUBWAY", hue: 45.1, hex: "#896D18", w: 1600, h: 845 },
-    { no: 43, brand: "绿茶", hue: 53.2, hex: "#776A07", w: 1600, h: 770 },
-    { no: 44, brand: "正新鸡排", hue: 196.7, hex: "#12556E", w: 1600, h: 1073 },
-    { no: 45, brand: "啫米人家", hue: 214.0, hex: "#386298", w: 1600, h: 946 },
-    { no: 46, brand: "LAWSON", hue: 244.4, hex: "#1F159C", w: 1600, h: 914 },
-    { no: 47, brand: "luckin coffee", hue: 244.5, hex: "#352F7D", w: 1423, h: 1600 }
+    { no: 27, brand: "裴社长", hue: 35.5, hex: "#8C6122", w: 1600, h: 874 },
+    { no: 28, brand: "牛排家", hue: 35.7, hex: "#7E581F", w: 1600, h: 1510 },
+    { no: 29, brand: "稻状元", hue: 35.8, hex: "#8F6424", w: 1600, h: 832 },
+    { no: 30, brand: "BébéDonut", hue: 36.0, hex: "#846940", w: 1067, h: 1600 },
+    { no: 31, brand: "Venchi", hue: 36.0, hex: "#966F36", w: 1600, h: 999 },
+    { no: 32, brand: "Peet's Coffee", hue: 36.2, hex: "#744B0C", w: 1600, h: 1067 },
+    { no: 33, brand: "田耕记", hue: 36.3, hex: "#614925", w: 1600, h: 800 },
+    { no: 34, brand: "糖纸", hue: 37.0, hex: "#6D532A", w: 1600, h: 1067 },
+    { no: 35, brand: "Tim Hortons", hue: 37.0, hex: "#7C5619", w: 1256, h: 1600 },
+    { no: 36, brand: "HATME", hue: 37.3, hex: "#8D6A2F", w: 1600, h: 894 },
+    { no: 37, brand: "MOLLY TEA 茉莉奶白", hue: 42.6, hex: "#8F6D1B", w: 1422, h: 1600 },
+    { no: 38, brand: "鮨政", hue: 42.9, hex: "#705920", w: 1600, h: 1079 },
+    { no: 39, brand: "巴奴毛肚火锅", hue: 43.3, hex: "#7E5D09", w: 1600, h: 1067 },
+    { no: 40, brand: "MOLLY TEA 茉莉奶白", hue: 44.0, hex: "#A38C4C", w: 1600, h: 1067 },
+    { no: 41, brand: "SUBWAY", hue: 45.1, hex: "#896D18", w: 1600, h: 845 },
+    { no: 42, brand: "绿茶", hue: 53.2, hex: "#776A07", w: 1600, h: 770 },
+    { no: 43, brand: "映水芙蓉", hue: 214.0, hex: "#386298", w: 1600, h: 946 }
   ];
 
 var PHOTO_URLS = {
@@ -462,27 +460,23 @@ var PHOTO_URLS = {
     "24": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DziQbHNQdo70lfx4DNZcz1ShnRA",
     "25": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WCsnbDoqgoT39Ix2ZyWcL2gdnkl",
     "26": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O93Rbc1RyoIy5VxkXMpcv6PJnOg",
-    "27": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BNwBbA47CoTgFcxDa4KcF1rvn0d",
-    "28": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Y1UXbAZuEoAiG0xsi1wcAzgInwh",
-    "29": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W04sbf23soxLw6xoSmhcrczdntf",
-    "30": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YmSbbxvM2oSy2zxCuTWcL901nRh",
-    "31": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VX45bCpWHolti3xjnXVcyR5Wnzc",
-    "32": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CiDrbwGwEoQctZxAVT0ci3RYnbe",
-    "33": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NLfrbWNRmoQbszx6i7McTxdyn9d",
-    "34": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H0P5bvsk5oT50uxzyVoc6xcUnub",
-    "35": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LD7mbudAWoRDwMxtvhFc0Z6Gnah",
-    "36": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Y4nEbJM4voHeJgxy7hacTOpynSh",
-    "37": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E6WGb7URfoXI8dxvsLZcBtc8nFc",
-    "38": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AVubbxPgZodlOHxdB7pcuCJVndd",
-    "39": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TncQbsX50oXWN4xAxmfc9SEOnVh",
-    "40": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/V9V0bWYzKopfhGxS0RPcr0ccnz1",
-    "41": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qdzob9VxEoNX5MxsgszcpKrinOW",
-    "42": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CzlgbFUyLohuOUxa4xPcGwkDn4b",
-    "43": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ODh7b3XVhoRhb2x8HIHceprpnpb",
-    "44": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CRxUb4dYeo8LUmxTRWUcvRfQn8b",
-    "45": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BADQbi0yboqmRqx9XKvcRlZDnSe",
-    "46": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZQVWbVd4loGx4IxTOpcc9Fx5nah",
-    "47": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ErvVbQBHGoojhQx7jJPclUNingf"
+    "27": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AQpfbaL8soQc3KxKAeicJLxjncb",
+    "28": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Au3tbUiNbomWylxKq36cPQmXnqg",
+    "29": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FLu8b9qymo7BpIxr3gncgYCBnDc",
+    "30": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JRidbQyAEorEi7xutEPcU0Ozn2e",
+    "31": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S27AbTHm5ovoM2xti3hczuSqnje",
+    "32": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YPhWbSdsFo9pIwxqfwgcbPU2nN2",
+    "33": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WVbFbWGePotwqUxiTKgc7R1onqc",
+    "34": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ws6tb2a6foM3EAxG2WMcEjkWnQc",
+    "35": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O9tEbFMDNojN7nx33aacQxWInpc",
+    "36": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/I7MybMASxo9LPDx2aV1cor8qn3f",
+    "37": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AeB5bgmqJoUa6VxWLp4c8gXynrh",
+    "38": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ob7Lbb1eaoYSchxDKugcWGCbnWd",
+    "39": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IvPJbTr0NolHAcxHOs0cHKrxnif",
+    "40": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S86WbRerSoPqVDxon3ochU5en7c",
+    "41": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ku7gbGmO4os6dLx9kqucXmzynne",
+    "42": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UKMhbzIPkomLM4xPkkKc2wwYnSK",
+    "43": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SeWVbVi49oY05CxQNr1csxfonvc"
   };
 
     var stage = document.getElementById("stage");
@@ -731,6 +725,45 @@ var PHOTO_URLS = {
   stage.addEventListener("pointerup", endDrag);
   stage.addEventListener("pointercancel", endDrag);
 
+  /* ---- outro: drag with the mouse/touch to slide the summary ---- */
+  var odown = false, oStartX = 0, oStartY = 0, oLeft = 0, oTop = 0;
+  outro.addEventListener("pointerdown", function(e){
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    var t = e.target;
+    if (t && t.closest && t.closest("a, button, input, select, textarea")) return;
+    e.preventDefault();
+    e.stopPropagation();
+    userMoved = true;
+    cancelMomentum();
+    odown = true;
+    oStartX = e.clientX; oStartY = e.clientY;
+    oLeft = stage.scrollLeft; oTop = outro.scrollTop;
+    outro.classList.add("dragging");
+    try { outro.setPointerCapture(e.pointerId); } catch(_){}
+  });
+  outro.addEventListener("pointermove", function(e){
+    if (!odown) return;
+    var dx = e.clientX - oStartX, dy = e.clientY - oStartY;
+    if (Math.abs(dx) > Math.abs(dy)){
+      stage.scrollLeft = oLeft - dx;
+    } else {
+      stage.scrollLeft = oLeft;
+      outro.scrollTop = oTop - dy;
+    }
+  });
+  function endOutroDrag(e){
+    if (!odown) return;
+    odown = false;
+    outro.classList.remove("dragging");
+    if (e) { try { outro.releasePointerCapture(e.pointerId); } catch(_){} }
+  }
+  outro.addEventListener("pointerup", endOutroDrag);
+  outro.addEventListener("pointercancel", endOutroDrag);
+  outro.addEventListener("lostpointercapture", function(){
+    odown = false;
+    outro.classList.remove("dragging");
+  });
+
   /* ---- resize ---- */
   var resizeTimer = null;
   window.addEventListener("resize", function(){
@@ -748,12 +781,19 @@ var PHOTO_URLS = {
     var svg = document.getElementById("hueWheel");
     if (!svg) return;
     svg.innerHTML = "";
-    svg.setAttribute("aria-label", lang === "zh"
-      ? "色相环：47 张照片在 360° 色相环上的分布，其中 43 张位于 345° 至 53° 的暖色带"
-      : "Hue wheel: the 47 photographs distributed across 360 degrees of hue; 43 sit in the warm band between 345° and 53°");
     var zh = lang === "zh";
     var NS = "http://www.w3.org/2000/svg";
     var CX = 240, CY = 240, BINS = 36;
+    var total = PHOTOS.length, warmC = 0, greenC = 0;
+    PHOTOS.forEach(function(p){
+      var k = p.hue < 330 ? p.hue : p.hue - 360;
+      if (k <= 53.2) warmC++;
+      if (p.hue >= 90 && p.hue <= 160) greenC++;
+    });
+    var coldC = total - warmC;
+    svg.setAttribute("aria-label", zh
+      ? "色相环：" + total + " 张照片在 360° 色相环上的分布，其中 " + warmC + " 张位于 345° 至 53° 的暖色带"
+      : "Hue wheel: the " + total + " photographs distributed across 360 degrees of hue; " + warmC + " sit in the warm band between 345° and 53°");
     var counts = [], sums = [];
     for (var i = 0; i < BINS; i++){ counts.push(0); sums.push([0, 0, 0]); }
 
@@ -820,14 +860,14 @@ var PHOTO_URLS = {
     });
 
     /* centre */
-    add("circle", { cx: CX, cy: CY, r: 84, fill: "#F2EFE8" });
-    add("text", { x: CX, y: CY - 2, "text-anchor": "middle", "font-size": 46, "font-weight": 800, fill: "#141311", "letter-spacing": "-1" }, "47");
+    add("circle", { cx: CX, cy: CY, r: 84, fill: "#FFFFFF" });
+    add("text", { x: CX, y: CY - 2, "text-anchor": "middle", "font-size": 46, "font-weight": 800, fill: "#141311", "letter-spacing": "-1" }, String(total));
     add("text", { x: CX, y: CY + 20, "text-anchor": "middle", "font-size": 13, "letter-spacing": 2.6, fill: "#847E71" }, zh ? "张照片" : "PHOTOGRAPHS");
-    add("text", { x: CX, y: CY + 44, "text-anchor": "middle", "font-size": 13, fill: "#5d584e" }, zh ? "43 暖色 · 4 冷色" : "43 warm · 4 cold");
+    add("text", { x: CX, y: CY + 44, "text-anchor": "middle", "font-size": 13, fill: "#5d584e" }, zh ? warmC + " 暖色 · " + coldC + " 冷色" : warmC + " warm · " + coldC + " cold");
 
     /* annotations in the empty parts of the wheel */
-    add("text", { x: 152, y: 112, "text-anchor": "middle", "font-size": 13, fill: "#847E71" }, zh ? "绿色 90°–160° · 0" : "green 90°–160° · 0");
-    add("text", { x: 112, y: 344, "text-anchor": "middle", "font-size": 13, fill: "#847E71" }, zh ? "冷色 197°–245° · 4" : "cold 197°–245° · 4");
+    add("text", { x: 152, y: 112, "text-anchor": "middle", "font-size": 13, fill: "#847E71" }, (zh ? "绿色 90°–160° · " : "green 90°–160° · ") + greenC);
+    add("text", { x: 112, y: 344, "text-anchor": "middle", "font-size": 13, fill: "#847E71" }, (zh ? "冷色 197°–245° · " : "cold 197°–245° · ") + coldC);
   }
 
   /* ---- language switch (EN / 中文) ---- */
@@ -836,7 +876,7 @@ var PHOTO_URLS = {
     coverEyebrow: { en: "Introduction to Cultural Studies · Midterm Assessment", zh: "文化研究导论 · 中期作业" },
     coverH1: { en: "Color<br>as<br>Culture", zh: "色彩<br>即<br>文化" },
     coverSub: { en: "A photographic spectrum of dining brands", zh: "餐饮品牌的色彩光谱" },
-    coverNote: { en: "47 photographs, reduced to their dominant hue and ordered from red to purple.", zh: "47 张照片，按整体主色相从红到紫依次排列。" },
+    coverNote: { en: "43 photographs, reduced to their dominant hue and ordered from red to purple.", zh: "43 张照片，按整体主色相从红到紫依次排列。" },
     coverHint: {
       en: "<span>Drag</span><span class=\"arrow\">→</span><span>Scroll</span><span>← →</span>",
       zh: "<span>拖拽</span><span class=\"arrow\">→</span><span>滚动</span><span>← →</span>"
@@ -844,16 +884,16 @@ var PHOTO_URLS = {
     slideFootLeft: { en: "Concepts into Creation — Format A", zh: "从概念到创作 — 形式 A" },
     slideFootRight: { en: "Master's Programme in Branding", zh: "品牌塑造硕士课程" },
     outroEyebrow: { en: "Concept — Color as Culture", zh: "概念 — 色彩即文化" },
-    outroH2: { en: "The colour the light chose", zh: "光选择的颜色" },
-    outroCn: { en: "光选择的颜色", zh: "The colour the light chose" },
-    wheelCaption: { en: "Hue wheel · share of the 47 photographs", zh: "色相环 · 照片在色相环上的分布" },
+    outroH2: { en: "The color the light chooses", zh: "光选择的颜色" },
+    outroCn: { en: "光选择的颜色", zh: "The color the light chooses" },
+    wheelCaption: { en: "Hue wheel · share of the 43 photographs", zh: "色相环 · 照片在色相环上的分布" },
     wheelH3: { en: "Share of photographs by hue", zh: "各色相区间的照片占比" },
     wheelWarmB: { en: "Warm band · 345°–53°", zh: "暖色带 · 345°–53°" },
-    wheelWarmE: { en: "43 of 47 photographs · 91.5%", zh: "47 张中的 43 张 · 91.5%" },
+    wheelWarmE: { en: "42 of 43 photographs · 97.7%", zh: "43 张中的 42 张 · 97.7%" },
     wheelGreenB: { en: "Green gap · 90°–160°", zh: "绿色空白 · 90°–160°" },
-    wheelGreenE: { en: "0 of 47 photographs · 0%", zh: "47 张中的 0 张 · 0%" },
+    wheelGreenE: { en: "0 of 43 photographs · 0%", zh: "43 张中的 0 张 · 0%" },
     wheelColdB: { en: "Cold tail · 197°–245°", zh: "冷色末端 · 197°–245°" },
-    wheelColdE: { en: "4 of 47 photographs · 8.5%", zh: "47 张中的 4 张 · 8.5%" },
+    wheelColdE: { en: "1 of 43 photographs · 2.3%", zh: "43 张中的 1 张 · 2.3%" },
     wheelNote: {
       en: "Each wedge is a 10° hue bin; its length is the number of photographs that fall inside it, and its colour is the average of their measured HEX values. The ring behind it is the full 360° hue wheel.",
       zh: "每个 10° 扇区的长度代表落在该色相区间的照片数量，颜色取该区间照片的平均色值；扇区背后的圆环是完整的 360° 色相环。"
@@ -863,8 +903,8 @@ var PHOTO_URLS = {
     stat3: { en: "in green 90–160°", zh: "绿色 90–160°" },
     stat4: { en: "in 197°–245°", zh: "197°–245°" },
     method: {
-      en: "Method — 47 photographs of dining brands in one commercial district. Each image is reduced to its dominant hue (peak of saturated pixels in HSV) and sorted from 0° to 360°. Hue values are measured; HEX values are the resulting average colour of each photograph, not the brand's official colour.",
-      zh: "方法 — 同一商圈内 47 张餐饮品牌照片。每张照片取其主色相（HSV 中饱和像素的峰值），并按 0°–360° 排序。色相值为实测值；HEX 为每张照片的平均色，而非品牌的官方色。"
+      en: "Method — 43 photographs of dining brands in one commercial district. Each image is reduced to its dominant hue (peak of saturated pixels in HSV) and sorted from 0° to 360°. Hue values are measured; HEX values are the resulting average colour of each photograph, not the brand's official colour.",
+      zh: "方法 — 同一商圈内 43 张餐饮品牌照片。每张照片取其主色相（HSV 中饱和像素的峰值），并按 0°–360° 排序。色相值为实测值；HEX 为每张照片的平均色，而非品牌的官方色。"
     },
     outroFootLeft: { en: "← drag back to the beginning", zh: "← 拖回开头" },
     outroFootRight: { en: "Introduction to Cultural Studies · Format A · 2026", zh: "文化研究导论 · 形式 A · 2026" }
@@ -890,8 +930,8 @@ var PHOTO_URLS = {
       : "Color as Culture — A Photographic Spectrum of Dining Brands";
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", lang === "zh"
-      ? "47 张餐饮品牌照片，按整体主色相从红到紫排序。色彩即文化 — 文化研究导论中期作业。"
-      : "47 photographs of dining brands, sorted by their dominant hue from red to purple. Color as Culture — Introduction to Cultural Studies, Midterm Assessment.");
+      ? "43 张餐饮品牌照片，按整体主色相从红到紫排序。色彩即文化 — 文化研究导论中期作业。"
+      : "43 photographs of dining brands, sorted by their dominant hue from red to purple. Color as Culture — Introduction to Cultural Studies, Midterm Assessment.");
     scrubber.setAttribute("aria-label", lang === "zh" ? "滚动位置 — 拖动浏览长卷" : "Scroll position — drag to move through the strip");
 
     var btns = langSwitch.querySelectorAll("button");
@@ -911,7 +951,7 @@ var PHOTO_URLS = {
     try { localStorage.setItem("cac-lang", currentLang); } catch(_){}
   });
 
-  /* ---- deep links: #1 … #47, #outro ---- */
+  /* ---- deep links: #1 … #43, #outro ---- */
   var userMoved = false;
   stage.addEventListener("pointerdown", function(){ userMoved = true; }, true);
   stage.addEventListener("wheel", function(){ userMoved = true; }, { passive: true, capture: true });
