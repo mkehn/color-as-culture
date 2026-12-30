@@ -11,6 +11,10 @@
     --ink:#141311;
     --muted:#847E71;
     --line:rgba(20,19,17,.18);
+    --hud-top:15px;
+    --hud-h:28px;
+    --hud-bottom:12px;
+    --content-top:calc(var(--hud-top) + var(--hud-h) + var(--hud-bottom) + var(--hud-top));
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
@@ -27,14 +31,15 @@
   .hud{
     position:fixed; top:0; left:0; right:0; z-index:30;
     display:flex; align-items:center; gap:18px;
-    padding:15px 22px 12px;
+    padding:var(--hud-top) 22px var(--hud-bottom);
     pointer-events:none;
+    background:linear-gradient(to bottom, var(--paper) calc(100% - 10px), rgba(255,255,255,0) 100%);
   }
   .hud-title{
     font-size:10px; letter-spacing:.22em; font-weight:700; white-space:nowrap;
   }
   .hud-mid{
-    flex:1; position:relative; display:flex; align-items:center; height:28px;
+    flex:1; position:relative; display:flex; align-items:center; height:var(--hud-h);
     pointer-events:auto; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none;
   }
   .hud-mid.dragging{ cursor:grabbing; }
@@ -107,7 +112,7 @@
   /* ---------- COVER ---------- */
   .cover{
     display:flex; flex-direction:column; align-items:flex-start; text-align:left;
-    padding:64px 7vw 54px;
+    padding:var(--content-top) 7vw 54px;
     overflow-y:auto;
   }
   .cover-inner{ max-width:1200px; width:100%; margin:auto 0; }
@@ -190,7 +195,7 @@
   /* ---------- OUTRO ---------- */
   .outro{
     display:flex; flex-direction:column; align-items:flex-start;
-    padding:66px 7vw 54px;
+    padding:var(--content-top) 7vw 54px;
     overflow-y:auto;
     cursor:grab; touch-action:none; overscroll-behavior:contain;
   }
@@ -275,11 +280,12 @@
 
   /* ---------- RESPONSIVE ---------- */
   @media (max-width:760px){
-    .hud{ padding:12px 14px 10px; gap:10px; }
+    :root{ --hud-top:12px; --hud-bottom:10px; }
+    .hud{ padding:var(--hud-top) 14px var(--hud-bottom); gap:10px; }
     .hud-title{ font-size:9px; letter-spacing:.16em; }
     .hud-count{ min-width:40px; font-size:9px; }
     .lang-switch button{ font-size:9px; padding:3px 6px; }
-    .cover{ padding:60px 6vw 46px; }
+    .cover{ padding:var(--content-top) 6vw 46px; }
     .cover-rule{ margin:22px 0 16px; }
     .cover-note{ font-size:12px; }
     .slide-foot{ left:6vw; right:6vw; bottom:16px; font-size:9px; flex-direction:column; gap:5px; }
@@ -288,7 +294,7 @@
     .piece{ padding-bottom:46px; }
     .piece .cap{ font-size:10.5px; left:7px; }
     .cap-color{ font-size:9px; }
-    .outro{ padding:58px 6vw 44px; }
+    .outro{ padding:var(--content-top) 6vw 44px; }
     .outro h2{ letter-spacing:-.025em; }
     .outro-cols{ grid-template-columns:1fr; gap:14px; }
     .wheel-block{ grid-template-columns:1fr; gap:18px; }
@@ -364,7 +370,7 @@
             <p>I also have to place myself in the data. I took all 43 photographs on foot over two evenings, standing in corridors, often at the edge of the walkway, deciding what to include in the frame. My eyes adapted to the tungsten light and read it as “normal”; it was the screen at 映水芙蓉 that looked cold. As a branding student I am trained to notice designed color, so I went looking for brand codes where the mall was actually talking about light. The measurement is a position too: the dominant hue is the peak of saturated pixels in HSV, a technical choice that collapses a whole photograph into a single degree. A different framing, a different white balance or a different hour would have produced a slightly different wheel.</p>
 
             <h3>Representation</h3>
-            <p>So does a color carry meaning on its own? A hue is only a wavelength until a culture attaches a reading to it. Red means appetite, green freshness, blue trust: these are conventions, not properties of light; the same amber can mean “fried”, “old”, “luxurious” or “home”, depending on who is looking. Meaning is produced in practice, between the brand’s code, the designed space and the visitor’s memory. The wheel is itself a representation: a 360° technical diagram that I made, and that makes the “warm field” visible. It does not show what the colors mean; it shows how one particular way of looking, mine, keeps finding the same hue.</p>
+            <p>So does a color carry meaning on its own? A hue is only a wavelength until a culture attaches a reading to it. Red means appetite, green freshness, blue trust: these are conventions, not properties of light; the same amber can mean “fried”, “old”, “luxurious” or “home”, depending on who is looking. Meaning is produced in practice, between the brand’s code, the designed space and the visitor’s memory. The wheel is itself a representation: a 360° hue-wheel diagram that I made, and that makes the “warm field” visible.</p>
 
             <p>This is exactly how “color as culture” works: not only how brands use color, but how a shared, designed and light-saturated environment re-encodes it, and how visitors, cameras and our habits complete the code. Warmth here is not a fact about brands, but a way of seeing produced between them, the mall and me.</p>
           </div>
@@ -373,22 +379,22 @@
             <p>43张照片中有42张在色相轮的345°至53°之间（红色、橙色、琥珀色、黄绿色），而90°至160°之间的绿色范围则一片空白。温暖的室内灯光将各品牌融为一片连续的色域；只有一张照片“映水芙蓉”（214°）打破了这一规律。</p>
 
             <h3>例外是一块屏幕，而非店铺</h3>
-            <p>这张唯一的冷色调照片并未展现冷色调的品牌。其蓝色源自前景中一块巨大的背光菜单板——一道菜肴泛着青色光芒，而店铺名称则以金色勾勒，圆形标志则是绿色的。屏幕本身发光；画面中的其他部分仅反射了商场内的钨丝灯光。因此，这个异类并非选择蓝色作为品牌色的品牌，而是一个光芒四射、盖过周围环境的发光表面。若仅以标志本身为标准，“映水芙蓉”本应与其他暖色调空间并列。这就是本次练习的第一课：色轮记录的不是品牌的意图，而是光线所透出的色彩——正如我的相机所记录的那样。</p>
+            <p>这张唯一的冷色调照片并未展现冷色调的品牌。其蓝色源自前景中一块巨大的背光菜单板：一道菜肴泛着青色光芒，而店铺名称则以金色勾勒，圆形标志则是绿色的。屏幕本身发光；画面中的其他部分仅反射了商场内的钨丝灯光。因此，这个异类并非选择蓝色作为品牌色的品牌，而是一个光芒四射、盖过周围环境的发光表面。若仅以标志本身为标准，“映水芙蓉”本应与其他暖色调空间并列。这就是本次练习的第一课：色轮记录的不是品牌的意图，而是光线所透出的色彩，正如我的相机所记录的那样。</p>
 
             <h3>谁掌控着光线？</h3>
-            <p>环境本身无法“夺回”某种颜色。商场里的琥珀色是经过设计的。业主规定了走廊和中庭的照明；照明顾问和室内设计师确定了暖色温——通常在2700至3000 K之间——这种色温能放缓顾客的步调，让食物看起来更诱人；租户则在自己的标志后方悬挂下射灯和灯箱；而相机的自动白平衡功能，会将这种暖色调部分视为中性色。在品牌、室内设计师和商场之间，商场的掌控范围最为广泛：它规定了地板、天花板和营业时间，而品牌仅能控制一个狭窄的边界：招牌、菜单板和店面。然而，品牌并非仅仅是受害者：温暖的店面照明也是一种商业选择，它传递出食欲、新鲜感和“高端”的待客之道。这种“重塑”并非由任何单一场所独自完成；它是物业管理方、设计师、连锁品牌以及最终像我这样的访客共同塑造的——我们已习惯这种暖意，甚至可能觉得灯光冷峻的餐厅有些格格不入。</p>
+            <p>环境本身无法“夺回”某种颜色。商场里的琥珀色是经过设计的。业主规定了走廊和中庭的照明；照明顾问和室内设计师确定了暖色温（通常在2700至3000 K之间），这种色温能放缓顾客的步调，让食物看起来更诱人；租户则在自己的标志后方悬挂下射灯和灯箱；而相机的自动白平衡功能，会将这种暖色调部分视为中性色。在品牌、室内设计师和商场之间，商场的掌控范围最为广泛：它规定了地板、天花板和营业时间，而品牌仅能控制一个狭窄的边界：招牌、菜单板和店面。然而，品牌并非仅仅是受害者：温暖的店面照明也是一种商业选择，它传递出食欲、新鲜感和“高端”的待客之道。这种“重塑”并非由任何单一场所独自完成；它是物业管理方、设计师、连锁品牌以及最终像我这样的访客共同塑造的：我们已习惯这种暖意，甚至可能觉得灯光冷峻的餐厅有些格格不入。</p>
 
             <h3>编码与解码</h3>
             <p>斯图尔特·霍尔（Stuart Hall）的理论模型在此有所裨益。品牌通过色彩编码其首选含义：红色代表食欲，绿色代表新鲜，蓝色代表信任。但这一信息只有通过场所的“代码”才能传递给访客。在商场里，解码过程发生在温暖的光晕之下，这种光晕就像电视频道中的“雪花”一样：肯德基和米村拌饭的红色，茶馆的绿色，都被接收为琥珀橙色。访客可以采纳主流解读（这是一个令人向往的餐饮区），对其进行重新诠释（我认出了那个标志，但一切看起来都大同小异），或者干脆忽略这一信息。走过时，色彩变得模糊不清，唯一被捕捉到的信息就是光芒本身。灯光并非抹去了品牌的信息，而是将其压缩成了一条可读性极窄的频带。</p>
 
             <h3>品味、阶级与相同的温暖</h3>
-            <p>仅凭照片，布迪厄关于品味与阶级的提问更难回答。在我拍摄的43张照片中，廉价品牌与高端品牌并未因色调而区分开来：肯德基和赛百味与“牛排家”及“鮨政”并排而立，角度介于35°至45°之间；而在“外婆家”的一碗面条，其色调与高级餐厅毫无二致。真正的区别在于色彩周围的框架：大理石、黄铜、玻璃、昏暗的光线——这些都是色轮无法呈现的。如果市场两端都使用暖色调，那是因为温暖可以被解读为不同的层次：快餐代表“刚出锅的”，高端餐饮则代表“木质与烛光”。商场的环境光面向的是没有明确区分的闲逛人群；阶级可能由材质和服务而非颜色所决定，尽管我的样本量太小，无法将此视为一条定律。</p>
+            <p>仅凭照片，布迪厄关于品味与阶级的提问更难回答。在我拍摄的43张照片中，廉价品牌与高端品牌并未因色调而区分开来：肯德基和赛百味与“牛排家”及“鮨政”并排而立，角度介于35°至45°之间；而在“外婆家”的一碗面条，其色调与高级餐厅毫无二致。真正的区别在于色彩周围的框架：大理石、黄铜、玻璃、昏暗的光线，这些都是色轮无法呈现的。如果市场两端都使用暖色调，那是因为温暖可以被解读为不同的层次：快餐代表“刚出锅的”，高端餐饮则代表“木质与烛光”。商场的环境光面向的是没有明确区分的闲逛人群；阶级可能由材质和服务而非颜色所决定，尽管我的样本量太小，无法将此视为一条定律。</p>
 
             <h3>我的立场</h3>
             <p>我也必须将自身置于数据之中。这43张照片均由我步行拍摄，耗时两个傍晚，我伫立在走廊中，常常站在走道的边缘，决定将什么纳入画面。我的眼睛适应了钨丝灯的光线，并将其视为“正常”；反倒是“映水芙蓉”餐厅的屏幕看起来有些冷峻。作为品牌设计专业的学生，我受过训练，会留意设计中的色彩，因此我开始寻找商场通过光线传递的品牌信号。这种测量本身也是一种定位：主导色调是HSV色空间中饱和像素的峰值，这种技术选择将整张照片浓缩为单一的色度值。若构图不同、白平衡不同或拍摄时间不同，生成的色轮也会略有差异。</p>
 
             <h3>表征</h3>
-            <p>那么，颜色本身是否具有意义？色相仅仅是一种波长，直到某种文化赋予其特定的解读。红色代表食欲，绿色代表新鲜，蓝色代表信任：这些都是约定俗成的概念，而非光的固有属性；同一种琥珀色，在不同观察者眼中，可能意味着“油炸的”、“陈旧的”、“奢华的”或“家的”。意义是在实践中产生的，它存在于品牌代码、设计空间与访客记忆之间。这个色轮本身就是一种表征：这是我制作的一幅360°技术图，它让“暖色场”变得可见。它并非展示这些颜色的含义，而是展示了一种特定的观察方式——我的观察方式——如何不断发现相同的色相。</p>
+            <p>那么，颜色本身是否具有意义？色相仅仅是一种波长，直到某种文化赋予其特定的解读。红色代表食欲，绿色代表新鲜，蓝色代表信任：这些都是约定俗成的概念，而非光的固有属性；同一种琥珀色，在不同观察者眼中，可能意味着“油炸的”、“陈旧的”、“奢华的”或“家的”。意义是在实践中产生的，它存在于品牌代码、设计空间与访客记忆之间。这个色轮本身就是一种表征：我制作了一幅360°色环图，它让“暖色场”变得可见。</p>
 
             <p>这正是“色彩即文化”的运作方式：不仅在于品牌如何运用色彩，更在于一个共享的、经过精心设计且光线饱和的环境如何对色彩进行重新编码，以及访客、相机和我们的习惯如何共同完善这一代码。这里的“温暖”并非品牌本身的客观事实，而是在品牌、商场与我之间共同构成的某种视角。</p>
           </div>
